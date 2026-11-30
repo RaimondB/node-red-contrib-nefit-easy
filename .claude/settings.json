@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm *)",
+      "Bash(git *)",
+      "Bash(gh *)",
+      "Bash(node *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(ls *)",
+      "Bash(jq *)",
+      "Bash(python3 *)",
+      "Bash(journalctl *)",
+      "Read",
+      "Edit",
+      "Write",
+      "Read(//home/raimondb/repos/homeassistant-nefit-easy/**)",
+      "Bash(./.venv-probe/bin/python -c ' *)",
+      "Bash(./scripts/ci:*)",
+      "Bash(sed -n '120,260p' /home/raimondb/repos/homeassistant-nefit-easy/../node-red-contrib-nefit-easy/node_modules/nefit-easy-core/lib/index.js)",
+      "Bash(sed -n '120,260p' node_modules/nefit-easy-core/lib/index.js)"
+    ]
+  }
+}
