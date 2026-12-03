@@ -19,7 +19,7 @@ Also see [a number of importable examples in my repository](https://github.com/R
 This Node-RED Node is based on the [Nefit Easy™ commands library build by Robert Klep](https://github.com/robertklep/nefit-easy-commands).
 At this link also all usable commands are documented and not repeated here for maintainability.
 
-*Minimum supported Node version is now at 14.x.*
+*Requires Node-RED 4 or later on Node.js 22 or later. This node supports the Node-RED majors that are still active or in maintenance (see the [Node-RED release plan](https://nodered.org/about/releases/)) and the Node.js LTS versions that are not end-of-life. Dropping support for an older version is released as a new major version. CI tests the minimum versions on every pull request.*
 
 ## Features
 
