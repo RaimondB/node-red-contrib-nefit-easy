@@ -22,14 +22,14 @@
     "easy"
   ],
   "node-red": {
-    "version": ">=3.0.0",
+    "version": ">=4.0.0",
     "nodes": {
       "nefit-easy": "nefit-easy.js",
       "nefit-easy-config": "nefit-easy-config.js"
     }
   },
   "engines": {
-    "node": ">=18.5"
+    "node": ">=22"
   },
   "devDependencies": {
     "deep-extend": "^0.6.0",
