@@ -1,7 +1,7 @@
 {
   "name": "node-red-contrib-nefit-easy2",
   "version": "2.1.1",
-  "description": "The most extensive Nefit Easy node for Node RED",
+  "description": "DEPRECATED, no longer maintained: Nefit Easy node for Node-RED. Home Assistant users: see homeassistant-nefit-easy",
   "author": "Raimond Brookman <raimondb@gmail.com>",
   "license": "MIT",
   "repository": {
