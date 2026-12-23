@@ -1,5 +1,16 @@
 # Nefit Easy™ Node-RED Node
 
+> [!WARNING]
+> **This node is deprecated and no longer maintained.** There will be no new features or fixes. Existing installs keep working for as long as Bosch's service and your Node-RED version allow.
+>
+> **Why:** it is built on libraries that are no longer maintained ([`nefit-easy-commands`](https://github.com/robertklep/nefit-easy-commands), [`nefit-easy-core`](https://github.com/robertklep/nefit-easy-core) and the deprecated `node-xmpp-client`).
+>
+> **Security:** those libraries do not verify the TLS certificate of the Bosch server, so someone who can intercept your network traffic could impersonate it. They also pull in old packages with known vulnerabilities. Take this into account if you keep using the node.
+>
+> **What to use instead:** with Home Assistant, use [homeassistant-nefit-easy](https://github.com/RaimondB/homeassistant-nefit-easy), which is maintained and does verify the certificate. You can still use its entities in Node-RED through the Home Assistant nodes. There is no direct replacement for Node-RED without Home Assistant.
+>
+> If you want to take over this node, please [open an issue](https://github.com/RaimondB/node-red-contrib-nefit-easy/issues).
+
 [![NPM Version](https://img.shields.io/npm/v/node-red-contrib-nefit-easy2)](https://www.npmjs.com/package/node-red-contrib-nefit-easy2)
 [![NPM Download](https://img.shields.io/npm/dm/node-red-contrib-nefit-easy2)](https://npmjs.org/package/node-red-contrib-nefit-easy2)
 [![Build Status](https://github.com/RaimondB/node-red-contrib-nefit-easy/actions/workflows/npm-ci.yml/badge.svg)](https://github.com/RaimondB/node-red-contrib-nefit-easy/actions/workflows/npm-ci.yml)
