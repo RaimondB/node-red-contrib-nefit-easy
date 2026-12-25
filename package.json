@@ -12,6 +12,15 @@
     "url": "https://github.com/RaimondB/node-red-contrib-nefit-easy/issues"
   },
   "homepage": "https://github.com/RaimondB/node-red-contrib-nefit-easy#readme",
+  "files": [
+    "nefit-easy.js",
+    "nefit-easy.html",
+    "nefit-easy-config.js",
+    "nefit-easy-config.html",
+    "icons/",
+    "images/",
+    "examples/"
+  ],
   "dependencies": {
     "bluebird": "^3.7.2",
     "nefit-easy-commands": "^3.0.5"
